@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/*.md
+!/LICENSE
+!/*.py
+!/*.example.json
+!/launcher/
+!/launcher/index.html
+!/launcher/links.js
+!/launcher/links.example.json
+!/launcher/app.webmanifest

@@ -1,0 +1,9 @@
+{
+  "endpoint": "",
+  "folder": "/sdcard/DCIM/Camera",
+  "destination": "captures",
+  "interval": 15,
+  "strip": true,
+  "adb": "adb",
+  "ffmpeg": "ffmpeg"
+}
